@@ -1,0 +1,14 @@
+{
+  "sections": {
+    "0": {
+      "type": "main-page"
+    },
+    "1": {
+      "type": "contact"
+    }
+  },
+  "order": [
+    "0",
+    "1"
+  ]
+}

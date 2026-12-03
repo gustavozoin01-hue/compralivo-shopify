@@ -1,0 +1,50 @@
+{
+  "sections": {
+    "0": {
+      "type": "hero",
+      "blocks": {
+        "home": {
+          "type": "slide",
+          "settings": {
+            "eyebrow": "IDEAS PARA TU HOGAR",
+            "heading": "Pequeños cambios, grandes momentos.",
+            "description": "Encuentra ideas prácticas para disfrutar tu espacio.",
+            "button": "Descubrir productos"
+          }
+        },
+        "tech": {
+          "type": "slide",
+          "settings": {
+            "eyebrow": "INNOVACIÓN A TU ALCANCE",
+            "heading": "Conecta con lo que te gusta.",
+            "description": "Explora novedades y accesorios para tu rutina.",
+            "button": "Explorar novedades"
+          }
+        }
+      },
+      "block_order": [
+        "home",
+        "tech"
+      ]
+    },
+    "1": {
+      "type": "benefits"
+    },
+    "2": {
+      "type": "categories"
+    },
+    "3": {
+      "type": "featured"
+    },
+    "4": {
+      "type": "story"
+    }
+  },
+  "order": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+  ]
+}

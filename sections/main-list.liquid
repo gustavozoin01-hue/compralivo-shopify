@@ -1,0 +1,4 @@
+<section class="shell section"><h1>Categorías</h1><div class="categories">{% for collection in collections %}<a class="category" href="{{ collection.url }}">{% if collection.image %}{{ collection.image | image_url: width: 400 | image_tag: loading: 'lazy' }}{% endif %}<strong>{{ collection.title | escape }}</strong></a>{% endfor %}</div></section>
+{% schema %}
+{"name": "Main List", "settings": []}
+{% endschema %}

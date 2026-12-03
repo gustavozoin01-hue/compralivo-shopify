@@ -1,0 +1,4 @@
+<section class="shell section narrow">{% form 'contact' %}{% if form.posted_successfully? %}<p>Gracias por tu mensaje.</p>{% endif %}{{ form.errors | default_errors }}<label for="contactname">Nombre</label><input id="contactname" name="contact[name]" required><label for="contactemail">Correo electrónico</label><input id="contactemail" type="email" name="contact[email]" required><label for="contactbody">Mensaje</label><textarea id="contactbody" name="contact[body]" required></textarea><button class="btn">Enviar mensaje</button>{% endform %}</section>
+{% schema %}
+{"name": "Contact", "settings": [], "presets": [{"name": "Contact"}]}
+{% endschema %}

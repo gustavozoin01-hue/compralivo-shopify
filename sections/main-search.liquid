@@ -1,0 +1,4 @@
+<section class="shell section"><h1>Buscar productos</h1><form action="{{ routes.search_url }}" method="get" class="search"><input type="search" name="q" value="{{ search.terms | escape }}"><input type="hidden" name="type" value="product"><button>Buscar</button></form>{% if search.performed %}{% paginate search.results by 24 %}<div class="products">{% for item in search.results %}{% if item.object_type == 'product' %}{% render 'product-card', item: item %}{% endif %}{% else %}<p>No encontramos resultados.</p>{% endfor %}</div>{{ paginate | default_pagination }}{% endpaginate %}{% endif %}</section>
+{% schema %}
+{"name": "Main Search", "settings": []}
+{% endschema %}

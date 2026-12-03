@@ -1,0 +1,4 @@
+<section class="shell section"><span class="eyebrow">EXPLORA</span><h1>{{ collection.title | escape }}</h1><div class="rte">{{ collection.description }}</div>{% paginate collection.products by 24 %}<div class="products">{% for item in collection.products %}{% render 'product-card', item: item %}{% else %}<p>No hay productos disponibles.</p>{% endfor %}</div>{{ paginate | default_pagination }}{% endpaginate %}</section>
+{% schema %}
+{"name": "Main Collection", "settings": []}
+{% endschema %}
