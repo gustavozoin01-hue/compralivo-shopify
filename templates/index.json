@@ -7,8 +7,8 @@
           "type": "slide",
           "settings": {
             "eyebrow": "IDEAS PARA TU HOGAR",
-            "heading": "Todo lo que necesitas, en un solo lugar.",
-            "description": "Descubre ideas prácticas y novedades para disfrutar cada día.",
+            "heading": "Pequeños cambios, grandes momentos.",
+            "description": "Encuentra ideas prácticas para disfrutar tu espacio.",
             "button": "Descubrir productos"
           }
         },
@@ -25,7 +25,15 @@
       "block_order": [
         "home",
         "tech"
-      ]
+      ],
+      "settings": {
+        "eyebrow": "DESCUBRE ALGO NUEVO",
+        "heading": "Todo lo que necesitas, en un solo lugar.",
+        "description": "Descubre ideas prácticas y novedades para disfrutar cada día.",
+        "button": "Explorar productos",
+        "autoplay": true,
+        "interval": 6
+      }
     },
     "1": {
       "type": "benefits"
