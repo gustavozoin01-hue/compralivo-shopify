@@ -3,3 +3,53 @@
 .hero-wrap{padding-top:24px;position:relative}.hero-wrap .hero{margin:0;min-height:430px;padding:38px 42px}.hero-slide[hidden]{display:none!important}.hero-slide h2{font-size:clamp(32px,4.5vw,62px);letter-spacing:-.045em}.hero-slide:nth-child(2){background:linear-gradient(120deg,#f0f9ff,#dbeafe)}.hero-slide:nth-child(3){background:linear-gradient(120deg,#eaf2ff,#c7d9fa)}.carousel-controls{display:flex;align-items:center;justify-content:center;gap:12px;padding:12px}.carousel-controls button{border:0;background:#eaf1ff;color:#142239;border-radius:50%;width:34px;height:34px}.carousel-controls [data-dot]{width:10px;height:10px;padding:0;background:#a7b8d0}.carousel-controls [aria-current=true]{background:#2563eb;width:24px;border-radius:10px}.head{gap:24px}.navinner a:hover{color:#2563eb}.category{background:linear-gradient(150deg,#fff,#edf4ff);padding:20px 10px}.product-card{background:#fff}.product-link{display:block;padding:10px;border-radius:8px;background:#eff6ff;text-align:center}.wa-float{position:fixed;right:18px;bottom:18px;z-index:5;background:#136c42;color:#fff;padding:12px 17px;border-radius:30px;font-weight:700;box-shadow:0 5px 22px #14223930}.hero-art img{filter:drop-shadow(0 12px 18px #14223910)}@media(max-width:800px){.hero-wrap{padding:14px 12px 0}.hero-wrap .hero{padding:22px 16px;min-height:0}.hero-slide h2{font-size:34px}.hero-copy p{font-size:16px}.category{padding:12px 5px}.wa-float{bottom:12px;right:12px}.head{gap:10px}}
 /* CompraLivo 3.0 */
 :root{--blue:#2563eb;--navy:#142239;--line:#e3eaf3;--muted:#64748b}body{background:#f8fafc}.shell{max-width:1440px;padding-inline:40px}.announce{background:#101d32;letter-spacing:.35px}.head{padding-block:24px}.nav{background:white}.navinner{gap:30px;scrollbar-width:thin}.navinner a{padding:5px 0}.head,.navinner{max-width:1440px}.shopify-section:has(>.head){background:white}.search{border-radius:40px;max-width:none}.search button{display:grid;place-items:center}.search button svg,.cartlink svg{width:22px;height:22px}.cartlink{display:flex;align-items:center;gap:8px}.hero-wrap{padding-top:28px}.hero-wrap .hero{min-height:470px;border-radius:28px;padding:48px 56px;position:relative;isolation:isolate;background:linear-gradient(120deg,#e9f2ff 5%,#dbeafe 65%,#c5dafe)}.hero-copy{position:relative;z-index:1}.hero-copy h1,.hero-copy h2{max-width:660px;font-size:clamp(36px,4.1vw,68px);line-height:1.02;letter-spacing:-.055em}.hero-copy .btn{border-radius:40px;min-height:52px;box-shadow:0 8px 20px #2563eb25}.hero-art{position:relative}.hero-art img{max-height:420px}.hero-slide:not([hidden]) .hero-copy{animation:cl-enter .35s ease-out both}@keyframes cl-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}.benefits{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:10px;max-width:1360px}.benefits i svg{width:24px;height:24px}.section{padding-block:52px}.sectionhead{margin-bottom:26px}.sectionhead h2{font-weight:800}.categories{gap:16px}.category{border-radius:20px;background:white;padding:12px 10px 18px;min-width:0;box-shadow:0 3px 12px #14223906}.category img{background:linear-gradient(145deg,#eff6ff,#f8fafc);border-radius:13px;aspect-ratio:1.12;object-fit:contain;padding:12px}.category strong{font-size:15px}.category:hover{border-color:#93b7ff;transform:translateY(-4px)}.product-card{position:relative;border-radius:20px;box-shadow:0 3px 12px #14223908}.product-image{overflow:hidden}.product-image img{transition:transform .35s ease}.product-card:hover .product-image img{transform:scale(1.04)}.product-copy strong{min-height:0;line-height:1.4}.product-copy{display:grid;gap:8px}.product-link{border-radius:30px}.product-badge{position:absolute;top:12px;left:12px;background:#142239;color:white;border-radius:20px;padding:5px 11px;font-size:11px;font-weight:700;z-index:1}.product-badge.sale{background:#2563eb}.empty{background:white;border:1px solid var(--line);padding:42px 20px}.empty strong{display:block;color:var(--navy);font-size:19px;margin-bottom:8px}.story{background:linear-gradient(115deg,#101d32,#234475);border-radius:28px;padding:55px 60px}.story .btn{border-radius:30px}.detail{background:white;border-radius:24px;margin-block:25px;padding-block:40px}.detail-copy .btn{min-height:54px;border-radius:30px}.detail-copy select{width:100%;min-height:46px}.detail-copy details{color:#475569}.detail-copy details summary{color:#142239}.detail-copy .rte{line-height:1.75}.footergrid{padding-top:52px}.footergrid a:hover{color:white}.carousel-controls button{width:38px;height:38px}.carousel-controls [data-dot]{width:12px;height:12px}.carousel-controls [aria-current=true]{width:28px}.category:focus-visible,.product-card:focus-visible{outline-offset:3px}@media(max-width:800px){.shell{padding-inline:18px}.head{padding-block:15px}.hero-wrap .hero{padding:24px 18px;min-height:0;border-radius:20px}.hero-copy h1,.hero-copy h2{font-size:clamp(32px,8vw,46px)}.hero-art img{max-height:230px}.hero-copy{padding:8px}.benefits{margin-inline:12px;padding:15px 8px;gap:7px}.benefits i{width:36px;height:36px}.benefits i svg{width:19px;height:19px}.section{padding-block:32px}.categories{gap:9px}.category{padding:8px 5px 12px;border-radius:13px}.category strong{font-size:12px}.category img{padding:5px}.story{padding:30px 24px;border-radius:20px}.detail{margin:12px;padding:20px 15px}.cartlink svg{width:20px}.navinner{gap:20px}.sectionhead a{white-space:normal;text-align:right}.product-copy{gap:5px}.product-badge{top:7px;left:7px;font-size:10px}}@media(prefers-reduced-motion:reduce){.hero-slide:not([hidden]) .hero-copy{animation:none}.product-card:hover,.category:hover{transform:none}}
+
+/* CompraLivo 3.1 — compact responsive storefront */
+@media(min-width:801px){
+ .hero-wrap{padding-top:20px}
+ .hero-wrap .hero{min-height:350px;padding:28px 48px;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+ .hero-copy h1,.hero-copy h2{font-size:clamp(36px,3.6vw,56px)}
+ .hero-art img{max-height:310px}
+ .hero-copy p{margin-bottom:20px;font-size:17px}
+ .head{padding-block:17px}
+}
+@media(max-width:800px){
+ .announce{padding:5px 10px;font-size:11px;line-height:1.4}
+ .head{padding:10px 14px;gap:8px;min-width:0;justify-content:space-between}
+ .head .brand{font-size:21px;gap:7px;letter-spacing:-1px;min-width:0}
+ .head .brand img{width:32px;height:32px;flex-shrink:0}
+ .head .brand small{font-size:8px;margin-top:3px}
+ .cartlink{font-size:12px;gap:5px;margin-left:0;min-height:36px}
+ .cartlink span{padding:2px 6px}
+ .search{flex-basis:100%;min-width:0;border-radius:12px}
+ .search input{padding:8px 12px;font-size:14px;min-height:38px}
+ .search button{padding:0 12px}
+ .search button svg{width:19px;height:19px}
+ .navinner{display:flex;flex-wrap:wrap;justify-content:center;gap:0 12px;white-space:normal;overflow:visible;padding:4px 10px;font-size:11px}
+ .navinner a{padding:6px 0;line-height:1.3}
+ .hero-wrap{padding:10px 12px 0}
+ .hero-wrap .hero{grid-template-columns:minmax(0,1fr);gap:0;padding:16px 18px 10px;min-height:0;border-radius:16px}
+ .hero-copy{padding:0}
+ .hero-copy .eyebrow{font-size:9px;letter-spacing:1.3px;margin-bottom:7px}
+ .hero-copy h1,.hero-copy h2{font-size:clamp(25px,6.5vw,36px);line-height:1.08;letter-spacing:-.04em;margin-bottom:9px}
+ .hero-copy p{font-size:13px;line-height:1.4;margin-bottom:12px}
+ .hero-copy .btn{font-size:12px;padding:9px 15px;min-height:40px;gap:6px}
+ .hero-art img{width:100%;height:clamp(105px,32vw,150px);max-height:150px;object-fit:contain}
+ .carousel-controls{padding:5px 0;gap:10px}
+ .carousel-controls button{width:32px;height:32px}
+ .carousel-controls [data-dot]{width:9px;height:9px}
+ .carousel-controls [aria-current=true]{width:20px}
+ .benefits{margin-top:5px;padding:10px 6px;gap:5px;border-radius:12px}
+ .benefits>div{font-size:11px;gap:4px;min-width:0}
+ .benefits i{width:30px;height:30px}
+ .benefits i svg{width:17px;height:17px}
+ .benefits small{font-size:9px;line-height:1.3}
+ .section{padding-block:24px}
+}
+@media(max-width:350px){
+ .head .brand{font-size:18px}
+ .head .brand img{width:29px;height:29px}
+ .cartlink{font-size:11px}
+ .navinner{gap:0 8px;font-size:10px}
+ .hero-wrap .hero{padding:14px 14px 8px}
+}
